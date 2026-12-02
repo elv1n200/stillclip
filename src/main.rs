@@ -4,6 +4,7 @@
 
 mod audio_editor;
 mod desktop;
+mod feed;
 mod killfeed;
 mod valorant;
 mod auto_highlights;

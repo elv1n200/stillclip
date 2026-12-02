@@ -87,6 +87,18 @@ jobs:
           name: installer-checks
           path: installer-checks/
           if-no-files-found: ignore
+  eval-tool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: tools/eval
+      - name: Detection rules and evaluation tool (shared sources, no OCR models)
+        working-directory: tools/eval
+        run: cargo test --locked
   interface:
     runs-on: ubuntu-latest
     timeout-minutes: 10
