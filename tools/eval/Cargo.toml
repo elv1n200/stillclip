@@ -1,0 +1,21 @@
+[package]
+name = "stillclip-eval"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Offline accuracy check for Stillclip's VALORANT killfeed detection"
+
+# Standalone on purpose: the app crate is Windows-only, this tool runs anywhere
+# (Linux, macOS, Windows) and shares the detection sources via #[path].
+[workspace]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+ocrs = { version = "0.14", default-features = false, features = ["onnx"] }
+rten = { version = "0.28", default-features = false, features = ["onnx_format"] }
+image = { version = "0.25", default-features = false, features = ["png", "bmp"] }
+
+[profile.release]
+debug = false

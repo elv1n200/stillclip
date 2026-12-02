@@ -102,3 +102,8 @@ Real validation still needs recorded matches with annotated own kills, deaths,
 other-player events, revives and round changes across layouts, languages and
 resolutions. Measure correct events, false positives, missed events and duplicates
 separately, plus CPU/FPS impact and save delay. See the linked Windows checklist.
+
+[`tools/eval`](../tools/eval/README.md) measures exactly that offline: it runs
+the app's OCR on a recording once, then replays the stored words through the
+detection rules and scores them against hand-made labels (correct, missed, false
+and duplicate kills, round changes and timing).

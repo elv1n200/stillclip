@@ -47,7 +47,7 @@ Symbol im Infobereich.
 | `src/portrait.rs` | Validierter und verschiebbarer 9:16-Zuschnitt |
 | `src/audio_test.rs` | Temporäre Audio-Vorschau mit den gewählten Tonquellen |
 | `src/highlights.rs` | Mehrere Ausschnitte vereinheitlichen, verbinden und als Highlight exportieren |
-| `src/valorant.rs`, `src/killfeed.rs` | Lokale Bildauswertung, Ereignisbestätigung und Gruppierung; siehe [HIGHLIGHTS.md](HIGHLIGHTS.md) |
+| `src/feed.rs`, `src/valorant.rs`, `src/killfeed.rs` | Killfeed-OCR, Ereignisbestätigung und Gruppierung; siehe [HIGHLIGHTS.md](HIGHLIGHTS.md). `feed.rs` und `valorant.rs` bleiben frei von App-Abhängigkeiten, weil [`tools/eval`](../tools/eval/README.md) sie mitbenutzt |
 | `src/auto_highlights.rs` | Automatische Verarbeitung fertiger Aufnahmesegmente, begrenztes Archiv und Clip-Speicherung |
 | `src/diagnostics.rs` | Begrenztes Lesen und Auswerten vollständiger FFmpeg-Fortschrittsmeldungen |
 | `src/games.rs` | Spieleliste, Fenster-/Prozess-Erkennung, Watcher-Thread |
